@@ -8,6 +8,7 @@ export interface PricingPlanGroup {
   marketplace: string
   mark: string
   markClassName: string
+  logo?: string
   tierNames: string[]
   tierPrices: number[]
   features: PricingFeatureRow[]
@@ -31,12 +32,19 @@ const sharedFeatures: PricingFeatureRow[] = [
   { label: "Brand Gating", values: [false, true] },
 ]
 
-function sharedPlan(id: string, marketplace: string, mark: string, markClassName: string): PricingPlanGroup {
+function sharedPlan(
+  id: string,
+  marketplace: string,
+  mark: string,
+  markClassName: string,
+  logo?: string
+): PricingPlanGroup {
   return {
     id,
     marketplace,
     mark,
     markClassName,
+    logo,
     tierNames: sharedTierNames,
     tierPrices: sharedTierPrices,
     features: sharedFeatures,
@@ -49,6 +57,7 @@ export const marketplacePricing: PricingPlanGroup[] = [
     marketplace: "Amazon",
     mark: "a",
     markClassName: "bg-[#0F1621] text-[#FF9900]",
+    logo: "/logos/amazon.svg",
     tierNames: ["Lite", "Standard", "Premium"],
     tierPrices: [2999, 4999, 7999],
     features: [
@@ -72,9 +81,9 @@ export const marketplacePricing: PricingPlanGroup[] = [
       { label: "Prime Tag Enrolment (SFP)", values: [false, false, true] },
     ],
   },
-  sharedPlan("flipkart", "Flipkart", "F", "bg-[#2874F0] text-white"),
-  sharedPlan("myntra", "Myntra", "My", "bg-[#FF3F6C] text-white"),
-  sharedPlan("meesho", "Meesho", "M", "bg-[#9F2089] text-white"),
+  sharedPlan("flipkart", "Flipkart", "F", "bg-[#2874F0] text-white", "/logos/flipkart.svg"),
+  sharedPlan("myntra", "Myntra", "My", "bg-[#FF3F6C] text-white", "/logos/myntra.svg"),
+  sharedPlan("meesho", "Meesho", "M", "bg-[#9F2089] text-white", "/logos/meesho.png"),
   sharedPlan("paytm", "Paytm Mall", "P", "bg-[#00BAF2] text-white"),
   sharedPlan("snapdeal", "Snapdeal", "S", "bg-[#E40046] text-white"),
   sharedPlan("udaan", "Udaan", "U", "bg-[#D7263D] text-white"),
