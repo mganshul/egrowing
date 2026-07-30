@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 import { Check, X } from "lucide-react"
 import { PageHero } from "@/components/shared/page-hero"
 import { Container } from "@/components/shared/container"
@@ -50,14 +51,26 @@ export default function PricingPage() {
                       value={plan.id}
                       className="flex items-center gap-2 px-3 py-2.5 text-sm data-active:after:bg-primary"
                     >
-                      <span
-                        className={cn(
-                          "flex size-6 items-center justify-center rounded-md text-[0.65rem] font-bold",
-                          plan.markClassName
-                        )}
-                      >
-                        {plan.mark}
-                      </span>
+                      {plan.logo ? (
+                        <span className="flex h-6 w-8 shrink-0 items-center justify-center">
+                          <Image
+                            src={plan.logo}
+                            alt={`${plan.marketplace} logo`}
+                            width={64}
+                            height={24}
+                            className="max-h-6 w-auto object-contain"
+                          />
+                        </span>
+                      ) : (
+                        <span
+                          className={cn(
+                            "flex size-6 shrink-0 items-center justify-center rounded-md text-[0.65rem] font-bold",
+                            plan.markClassName
+                          )}
+                        >
+                          {plan.mark}
+                        </span>
+                      )}
                       {plan.marketplace}
                     </TabsTrigger>
                   ))}
