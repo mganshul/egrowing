@@ -7,19 +7,19 @@ import { IconBadge } from "@/components/shared/icon-badge"
 import { ServiceCard } from "@/components/cards/service-card"
 import { CtaBanner } from "@/components/sections/cta-banner"
 import { coreServices, megaMenuColumns, serviceCategories } from "@/lib/constants/services"
-import { Rocket, LayoutGrid, Megaphone, Camera } from "lucide-react"
+import { Rocket, Workflow, Megaphone, Camera } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Marketplace account setup, marketplace management, marketing & technology and creative services for ecommerce brands.",
+    "E-commerce consulting, technology & automation, marketing & growth and creative services for ecommerce brands.",
   alternates: { canonical: "/services" },
 }
 
 const categoryIcons = {
-  "marketplace-services": Rocket,
-  "marketplace-management": LayoutGrid,
-  "marketing-technology": Megaphone,
+  "ecommerce-consulting": Rocket,
+  "technology-automation": Workflow,
+  "marketing-growth": Megaphone,
   "creative-services": Camera,
 }
 

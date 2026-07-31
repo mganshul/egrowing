@@ -84,10 +84,10 @@ export const marketplacePricing: PricingPlanGroup[] = [
   sharedPlan("flipkart", "Flipkart", "F", "bg-[#2874F0] text-white", "/logos/flipkart.svg"),
   sharedPlan("myntra", "Myntra", "My", "bg-[#FF3F6C] text-white", "/logos/myntra.svg"),
   sharedPlan("meesho", "Meesho", "M", "bg-[#9F2089] text-white", "/logos/meesho.png"),
-  sharedPlan("paytm", "Paytm Mall", "P", "bg-[#00BAF2] text-white"),
-  sharedPlan("snapdeal", "Snapdeal", "S", "bg-[#E40046] text-white"),
-  sharedPlan("udaan", "Udaan", "U", "bg-[#D7263D] text-white"),
-  sharedPlan("tradeindia", "TradeIndia", "T", "bg-[#C1272D] text-white"),
+  sharedPlan("nykaa", "Nykaa", "N", "bg-[#FC2779] text-white", "/logos/nykaa.svg"),
+  sharedPlan("ajio", "Ajio", "AJ", "bg-[#2C2C2C] text-white"),
+  sharedPlan("zepto", "Zepto", "Z", "bg-[#8021EF] text-white"),
+  sharedPlan("blinkit", "Blinkit", "B", "bg-[#F8CB46] text-[#0C3D2E]"),
 ]
 
 export interface OneTimeService {

@@ -29,6 +29,10 @@ export function AboutPreview() {
             online business across multiple marketplaces. We don&apos;t just provide services — we become
             your dedicated ecommerce growth partner.
           </p>
+          <p className="mt-3 text-base leading-relaxed text-ink-500 sm:text-lg">
+            Founded by <span className="font-semibold text-secondary">[Founder Name]</span>,{" "}
+            <span className="font-semibold text-secondary">[Founder Credential / Title]</span>.
+          </p>
 
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div className="rounded-2xl border border-black/5 bg-muted p-5">

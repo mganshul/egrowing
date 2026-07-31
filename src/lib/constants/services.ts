@@ -1,51 +1,52 @@
 import {
   Rocket,
-  LayoutGrid,
-  ListChecks,
+  Workflow,
   Megaphone,
   Camera,
+  ListChecks,
+  LayoutGrid,
   Code2,
   TrendingUp,
   Briefcase,
-  Workflow,
 } from "lucide-react"
 import type { MegaMenuColumn, ServiceSummary } from "@/types"
 
 export const megaMenuColumns: MegaMenuColumn[] = [
   {
-    title: "Marketplace Services",
+    title: "E-Commerce Consulting",
     items: [
-      { label: "Account Launch & Setup", href: "/services#marketplace-services" },
-      { label: "Amazon Seller Registration", href: "/services#marketplace-services" },
-      { label: "Flipkart Registration", href: "/services#marketplace-services" },
-      { label: "Meesho Registration", href: "/services#marketplace-services" },
-      { label: "Brand Registry", href: "/services#marketplace-services" },
-      { label: "Category Approval", href: "/services#marketplace-services" },
-      { label: "Account Reinstatement", href: "/services#marketplace-services" },
+      { label: "Account Launch & Setup", href: "/services#ecommerce-consulting" },
+      { label: "Marketplace Registration & Approvals", href: "/services#ecommerce-consulting" },
+      { label: "Account Reinstatement", href: "/services#ecommerce-consulting" },
+      { label: "Daily Account Management", href: "/services#ecommerce-consulting" },
+      { label: "Buy Box Optimization", href: "/services#ecommerce-consulting" },
+      { label: "Pricing Strategy", href: "/services#ecommerce-consulting" },
+      { label: "Sales Reporting", href: "/services#ecommerce-consulting" },
+      { label: "Business Consulting", href: "/services#ecommerce-consulting" },
     ],
   },
   {
-    title: "Marketplace Management",
+    title: "Technology & Automation",
     items: [
-      { label: "Daily Operations", href: "/services#marketplace-management" },
-      { label: "Inventory Management", href: "/services#marketplace-management" },
-      { label: "Order Management", href: "/services#marketplace-management" },
-      { label: "Performance Monitoring", href: "/services#marketplace-management" },
-      { label: "Buy Box Optimization", href: "/services#marketplace-management" },
-      { label: "Pricing Strategy", href: "/services#marketplace-management" },
-      { label: "Sales Reporting", href: "/services#marketplace-management" },
+      { label: "Website Development", href: "/services#technology-automation" },
+      { label: "Shopify & WooCommerce", href: "/services#technology-automation" },
+      { label: "Custom MIS Dashboards", href: "/services#technology-automation" },
+      { label: "WhatsApp Automation", href: "/services#technology-automation" },
+      { label: "AI Automations", href: "/services#technology-automation" },
+      { label: "API Integration", href: "/services#technology-automation" },
+      { label: "Audit & Accounting", href: "/services#technology-automation" },
+      { label: "Review Tracker", href: "/services#technology-automation" },
     ],
   },
   {
-    title: "Marketing & Technology",
+    title: "Marketing & Growth",
     items: [
-      { label: "Amazon PPC", href: "/services#marketing-technology" },
-      { label: "Flipkart Ads", href: "/services#marketing-technology" },
-      { label: "SEO", href: "/services#marketing-technology" },
-      { label: "Shopify Development", href: "/services#marketing-technology" },
-      { label: "WooCommerce Development", href: "/services#marketing-technology" },
-      { label: "Automation", href: "/services#marketing-technology" },
-      { label: "API Integration", href: "/services#marketing-technology" },
+      { label: "Advertising & PPC", href: "/services#marketing-growth" },
+      { label: "Google Ads", href: "/services#marketing-growth" },
+      { label: "SEO Services", href: "/services#marketing-growth" },
+      { label: "Listing & Cataloging", href: "/services#marketing-growth" },
+      { label: "Social Media Marketing", href: "/services#marketing-growth" },
+      { label: "Digital Marketing", href: "/services#marketing-growth" },
     ],
   },
   {
@@ -68,7 +69,7 @@ export const coreServices: ServiceSummary[] = [
     description:
       "End-to-end seller registration, brand registry and category approvals so you launch on the right marketplaces without delays.",
     icon: Rocket,
-    category: "marketplace-services",
+    category: "ecommerce-consulting",
   },
   {
     slug: "marketplace-management",
@@ -76,7 +77,31 @@ export const coreServices: ServiceSummary[] = [
     description:
       "Daily operations, inventory, orders and performance monitoring handled by dedicated account managers.",
     icon: LayoutGrid,
-    category: "marketplace-management",
+    category: "ecommerce-consulting",
+  },
+  {
+    slug: "business-consulting",
+    title: "Business Consulting",
+    description:
+      "Strategic roadmaps for marketplace expansion, pricing and category growth backed by real seller data.",
+    icon: Briefcase,
+    category: "ecommerce-consulting",
+  },
+  {
+    slug: "website-development",
+    title: "Website Development",
+    description:
+      "High-converting Shopify and WooCommerce storefronts built for speed, scale and seamless checkout.",
+    icon: Code2,
+    category: "technology-automation",
+  },
+  {
+    slug: "automation-solutions",
+    title: "Automation Solutions",
+    description:
+      "Custom MIS dashboards, AI automations and API integrations that cut manual work across catalog, pricing and fulfilment.",
+    icon: Workflow,
+    category: "technology-automation",
   },
   {
     slug: "product-listing",
@@ -84,7 +109,7 @@ export const coreServices: ServiceSummary[] = [
     description:
       "SEO-rich titles, bullet points and A+ content that convert browsers into buyers and improve organic ranking.",
     icon: ListChecks,
-    category: "marketplace-management",
+    category: "marketing-growth",
   },
   {
     slug: "advertising-ppc",
@@ -92,7 +117,15 @@ export const coreServices: ServiceSummary[] = [
     description:
       "Data-driven Amazon PPC, Flipkart Ads and sponsored campaigns engineered to lower ACOS and scale revenue.",
     icon: Megaphone,
-    category: "marketing-technology",
+    category: "marketing-growth",
+  },
+  {
+    slug: "digital-marketing",
+    title: "Digital Marketing",
+    description:
+      "SEO, performance marketing and social strategy that build demand beyond the marketplace itself.",
+    icon: TrendingUp,
+    category: "marketing-growth",
   },
   {
     slug: "creative-studio",
@@ -102,55 +135,23 @@ export const coreServices: ServiceSummary[] = [
     icon: Camera,
     category: "creative-services",
   },
-  {
-    slug: "website-development",
-    title: "Website Development",
-    description:
-      "High-converting Shopify and WooCommerce storefronts built for speed, scale and seamless checkout.",
-    icon: Code2,
-    category: "marketing-technology",
-  },
-  {
-    slug: "digital-marketing",
-    title: "Digital Marketing",
-    description:
-      "SEO, performance marketing and social strategy that build demand beyond the marketplace itself.",
-    icon: TrendingUp,
-    category: "marketing-technology",
-  },
-  {
-    slug: "business-consulting",
-    title: "Business Consulting",
-    description:
-      "Strategic roadmaps for marketplace expansion, pricing and category growth backed by real seller data.",
-    icon: Briefcase,
-    category: "marketplace-services",
-  },
-  {
-    slug: "automation-solutions",
-    title: "Automation Solutions",
-    description:
-      "API integrations and workflow automation that cut manual work across catalog, pricing and fulfilment.",
-    icon: Workflow,
-    category: "marketing-technology",
-  },
 ]
 
 export const serviceCategories = [
   {
-    id: "marketplace-services",
-    title: "Marketplace Services",
-    description: "Everything you need to get selling — registrations, approvals and brand protection.",
+    id: "ecommerce-consulting",
+    title: "E-Commerce Consulting",
+    description: "Account launch, growth strategy and daily operations for your marketplace storefronts.",
   },
   {
-    id: "marketplace-management",
-    title: "Marketplace Management",
-    description: "Hands-on daily management that keeps your storefronts healthy and growing.",
+    id: "technology-automation",
+    title: "Technology & Automation",
+    description: "Storefronts, dashboards and automations that cut manual work and keep data in sync.",
   },
   {
-    id: "marketing-technology",
-    title: "Marketing & Technology",
-    description: "Advertising, SEO and engineering that compound your growth over time.",
+    id: "marketing-growth",
+    title: "Marketing & Growth",
+    description: "Advertising, content and SEO that convert browsers into buyers and build demand.",
   },
   {
     id: "creative-services",

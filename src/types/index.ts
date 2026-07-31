@@ -46,6 +46,8 @@ export interface StatItem {
   suffix: string
   prefix?: string
   label: string
+  description: string
+  icon: LucideIcon
 }
 
 export interface FaqItem {

@@ -44,22 +44,22 @@ export function MegaMenu({ open, onNavigate }: MegaMenuProps) {
                 </ul>
 
                 {colIndex === 3 && (
-                  <div className="relative mt-6 flex-1 overflow-hidden rounded-2xl bg-gradient-dark p-5">
-                    <div className="bg-grid-pattern absolute inset-0 opacity-[0.08]" />
-                    <div className="relative">
-                      <p className="font-heading text-base font-bold text-white">
-                        Need Help Growing Online?
-                      </p>
-                      <p className="mt-1.5 text-sm text-white/70">
-                        Schedule a free consultation with our Ecommerce experts.
-                      </p>
-                      <Button asChild variant="gradient" size="sm" className="mt-4 w-full">
-                        <Link href="/book-consultation" onClick={onNavigate}>
-                          Book Consultation
-                          <ArrowRight />
-                        </Link>
-                      </Button>
-                    </div>
+                  <div className="relative mt-6 flex-1 overflow-hidden rounded-2xl bg-accent p-5">
+                    <p className="text-xs font-bold tracking-wide text-primary uppercase">
+                      Partner Program
+                    </p>
+                    <p className="mt-2 font-heading text-base font-bold text-secondary">
+                      Refer &amp; Earn 20%
+                    </p>
+                    <p className="mt-1.5 text-sm text-ink-600">
+                      Refer clients to us and get 20% commission on every successful conversion.
+                    </p>
+                    <Button asChild variant="gradient" size="sm" className="mt-4 w-full">
+                      <Link href="/contact" onClick={onNavigate}>
+                        Become a Partner
+                        <ArrowRight />
+                      </Link>
+                    </Button>
                   </div>
                 )}
               </div>

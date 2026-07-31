@@ -38,8 +38,9 @@ export function HomeHero() {
           </motion.h1>
 
           <motion.p variants={fadeUp} className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
-            We help brands launch, manage, advertise and scale across Amazon, Flipkart, Meesho, Shopify
-            and other leading marketplaces.
+            We manage marketplace operations, run performance advertising, build custom storefronts
+            and automate your workflows across Amazon, Flipkart, Meesho, Shopify and every other
+            marketplace that matters to your brand.
           </motion.p>
 
           <motion.div variants={fadeUp} className="mt-10 flex flex-wrap items-center gap-4">
@@ -63,10 +64,14 @@ export function HomeHero() {
           </motion.div>
 
           <motion.div variants={fadeUp} className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-white/50">
-            <span>Trusted by 500+ brands across</span>
-            <span className="font-heading font-semibold text-white/80">Amazon</span>
-            <span className="font-heading font-semibold text-white/80">Flipkart</span>
-            <span className="font-heading font-semibold text-white/80">Shopify</span>
+            <span>Platforms we manage:</span>
+            {["Amazon", "Flipkart", "Meesho", "Myntra", "Shopify", "Meta Ads", "Google Ads", "WhatsApp"].map(
+              (platform) => (
+                <span key={platform} className="font-heading font-semibold text-white/80">
+                  {platform}
+                </span>
+              )
+            )}
           </motion.div>
         </motion.div>
 
