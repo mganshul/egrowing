@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
   },
   icons: {
-    icon: "/favicon.svg",
+    icon: "/logo-icon.png",
   },
   robots: {
     index: true,

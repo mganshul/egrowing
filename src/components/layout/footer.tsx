@@ -1,3 +1,4 @@
+import Image from "next/image"
 import Link from "next/link"
 import { Mail, MapPin, Phone } from "lucide-react"
 import { FaLinkedinIn, FaInstagram, FaXTwitter, FaFacebookF, FaYoutube } from "react-icons/fa6"
@@ -20,16 +21,8 @@ export function Footer() {
       <Container className="relative">
         <div className="grid grid-cols-1 gap-12 pb-16 sm:grid-cols-2 lg:grid-cols-4">
           <div className="sm:col-span-2 lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2.5">
-              <span className="flex size-10 items-center justify-center rounded-xl bg-gradient-brand font-heading text-lg font-bold text-white shadow-glow-brand">
-                E
-              </span>
-              <span className="flex flex-col leading-none">
-                <span className="font-heading text-base font-bold text-white">E-Growing</span>
-                <span className="text-[0.65rem] font-medium tracking-wide text-white/50 uppercase">
-                  Solutions
-                </span>
-              </span>
+            <Link href="/" className="flex items-center">
+              <Image src="/logo-full.png" alt="E-Growing Solutions" width={200} height={48} className="h-10 w-auto" />
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/60">
               {siteConfig.description}

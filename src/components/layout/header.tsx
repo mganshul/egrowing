@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
+import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ArrowRight, ChevronDown } from "lucide-react"
@@ -50,9 +51,7 @@ export function Header() {
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
         <Link href="/" className="flex items-center gap-2.5">
-          <span className="flex size-10 items-center justify-center rounded-xl bg-gradient-brand font-heading text-lg font-bold text-white shadow-glow-brand">
-            E
-          </span>
+          <Image src="/logo-icon.png" alt="E-Growing Solutions" width={40} height={40} className="size-10" priority />
           <span className="flex flex-col leading-none">
             <span
               className={cn(
